@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard | Fraud Alert</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <h1 class="dashboard-title">Fraud Alert Dashboard</h1>
+        <p class="dashboard-subtitle">
+            Intelligent Fraud Detection System
+        </p>
+
+        <div class="dashboard-grid">
+
+            <!-- Upload CSV -->
+            <a href="/upload" class="dashboard-card upload-card">
+                <div class="card-icon">📂</div>
+                <h3>Upload CSV</h3>
+                <p>Bulk fraud detection on transaction datasets</p>
+            </a>
+
+            <!-- Manual Prediction -->
+            <a href="/manual" class="dashboard-card manual-card">
+                <div class="card-icon">✍️</div>
+                <h3>Manual Prediction</h3>
+                <p>Predict fraud for a single transaction</p>
+            </a>
+
+            <!-- About Project -->
+            <a href="/about" class="dashboard-card about-card">
+                <div class="card-icon">ℹ️</div>
+                <h3>About Project</h3>
+                <p>System overview and methodology</p>
+            </a>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
